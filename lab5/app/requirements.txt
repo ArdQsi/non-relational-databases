@@ -1,0 +1,5 @@
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+minio==7.2.*
+prometheus-client==0.21.*
+python-multipart==0.0.*
